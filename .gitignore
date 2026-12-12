@@ -1,0 +1,31 @@
+# Credentials
+secrets.py
+**/secrets.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# PlatformIO / Arduino build output
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.bin
+*.elf
+*.map
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local academic drafts and personal files
+Guardian_Band_Final_Year_Report.pdf
+Guardian_Band_Presentation-v4-final.pptx
+WhatsApp Image*.jpeg

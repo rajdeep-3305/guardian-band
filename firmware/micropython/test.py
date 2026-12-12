@@ -1,0 +1,5 @@
+print("ACC:", round(acc_g, 2))
+print("GYRO:", round(gyro_dps, 2))
+print("ANGLE:", round(posture_angle, 2))
+print("TOUCH:", touch.value())
+print("FALL:", fall_detected)
